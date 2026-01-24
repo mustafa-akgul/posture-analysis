@@ -1,0 +1,7 @@
+Model Yönü
+Model çeşitliliği: Hem Random Forest hem XGBoost kullanılmış, ardından VotingClassifier ile ensemble yapılmış. Bu, farklı algoritmaların güçlü yanlarını birleştirir.
+Optimizasyon: Optuna ile hiperparametre optimizasyonu yapılmış. Hem RF hem XGB için ayrı ayrı en iyi parametreler bulunmuş.
+Pipeline: Özellik çıkarımı, ölçeklendirme, label encoding ve model eğitimi tek bir pipeline’da toplanmış. Bu, kodun tekrar kullanılabilirliğini ve tutarlılığını artırır.
+Feature selection: SelectKBest ile en iyi özellikler seçilmiş, overfitting riski azaltılmış.
+Validation/Test: Doğru şekilde train/validation/test ayrımı yapılmış, test seti sadece final değerlendirme için kullanılmış. Data leakage önlenmiş.
+Sonuçlar: Her veri seti için tahminler alınmış ve predictions klasörüne kaydedilmiş.
