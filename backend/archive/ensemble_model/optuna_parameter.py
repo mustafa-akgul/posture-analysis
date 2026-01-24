@@ -71,7 +71,7 @@ class OptunaHyperparameter:
         return mean_score
 
     def optimize(self, n_trials=30):
-        print(f"\n--- 🚀 Optuna Optimization Started for {self.model_type.upper()} Model ---")
+        print(f"\n--- Optuna Optimization Started for {self.model_type.upper()} Model ---")
         print(f"Dataset shape: {self.train_data.shape}")
 
         self.study = optuna.create_study(
@@ -86,11 +86,11 @@ class OptunaHyperparameter:
         self.best_params = self.study.best_params
         self.best_value = self.study.best_value
 
-        print("\n--- ✅ Optimization Completed ---")
-        print(f"🏆 Best CV Accuracy: {self.best_value:.4f}")
-        print(f"📈 Best Trial: #{self.study.best_trial.number}")
+        print("\n---  Optimization Completed ---")
+        print(f" Best CV Accuracy: {self.best_value:.4f}")
+        print(f" Best Trial: #{self.study.best_trial.number}")
 
-        print("\n✨ Optimal Hyperparameters:")
+        print("\n Optimal Hyperparameters:")
         for key, value in self.best_params.items():
             print(f"  • {key}: {value}")
 
