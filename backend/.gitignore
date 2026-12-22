@@ -43,6 +43,7 @@ env/
 
 # Model Files (large files)
 *.h5
+*.keras
 *.pkl
 *.pickle
 *.joblib
@@ -50,7 +51,7 @@ env/
 *.pth
 
 # Datasets (if large)
-datasets/*.csv
+**/datasets/*.csv
 !datasets/sample_data.csv
 
 # Logs
