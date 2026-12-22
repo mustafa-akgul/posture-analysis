@@ -150,6 +150,8 @@ static const String API_BASE_URL = 'https://posture-api-krqg.onrender.com';
 static const int BATCH_SIZE = 20;
 ```
 
+This hosted instance is now switched off. Run `backend/batch_api` and set its address here.
+
 ### Request Format
 
 ```json
@@ -171,10 +173,11 @@ POST /predict
 
 ```json
 {
-  "prediction": ["normal", "slouch", "hunch", ...],
-  "count": 15
+  "prediction": ["normal"]
 }
 ```
+
+The list has one label per window of 20 readings, so one batch returns one label.
 
 ## Configuration
 
